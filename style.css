@@ -1,0 +1,361 @@
+*{
+    width: auto;
+    height: auto;
+    display: block;
+    padding: 0;
+    margin: 0;
+}
+.container-main{
+    width: auto;
+    height: auto;
+    display: block;
+    padding: 0 10vw;
+}
+
+.site-header {
+    width: auto;
+    height: 85px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.logo-wrapper {
+    width: auto;
+    height: auto;
+    display: block;
+    margin-top: 30px;
+}
+
+.nav-menu-top ul {
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    gap: 70px;
+    font-family: Lato;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 85px;
+    color: black;
+    list-style-type: none;
+}
+
+a {
+    width: auto;
+    height: auto;
+    display: inline;
+    text-decoration: none;
+}
+
+.header-actions {
+    width: auto;
+    height: auto;
+    display: flex;
+    gap: 35px;
+    margin-top: 17px;
+}
+
+.hero-section {
+    width: 100%;
+    height: 670px;
+    display: block;
+    position: relative;
+    padding-top: 170px;
+    background-image: url(/images/BG.jpg);
+    background-size: cover;
+    
+    p{
+        width: auto;
+        height: auto;
+        display: block;
+        margin-bottom: 60px;
+    }
+}
+
+.hero-bg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    object-fit: cover;
+}
+
+.hero-content {
+    width: auto;
+    height: auto;
+    display: block;
+    position: relative;
+    padding: 20px;
+    color: white;
+}
+
+.btn-sign {
+    width: auto;
+    height: auto;
+    display: inline;
+    font-family: Lato;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 51px;
+    text-decoration: none;
+    color: black;
+}
+.btn-primary {
+    width: auto;
+    height: 51px;
+    display: inline-block;
+    padding: 0 50px;
+    font-family: Lato;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 51px;
+    text-align: center;
+    color: white;
+    border-radius: 4px;
+    background-color: #01996D;
+}
+
+p{
+    width: auto;
+    height: auto;
+    display: block;
+    font-family: Lato;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 31px;
+    color: #484848;
+}
+
+h1{
+    width: auto;
+    height: auto;
+    display: block;
+    font-family: Georgia;
+    font-weight: 700;
+    font-size: 65px;
+    line-height: 100%;
+    color: #01996D;
+    margin-bottom: 30px;
+}
+
+h2{
+    width: auto;
+    height: auto;
+    display: block;
+    font-family: Georgia;
+    font-weight: 700;
+    font-size: 50px;
+    line-height: 80px;
+    color: #01996D;
+}
+
+.section-header {
+    width: auto;
+    height: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.section-label {
+    width: auto;
+    height: auto;
+    display: block;
+    padding-top: 170px;
+}
+
+.section-desc-right p {
+    width: auto;
+    height: auto;
+    display: block;
+    margin-top: 25px;
+}
+
+.cards-grid {
+    width: auto;
+    height: auto;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 150px;
+}
+
+.card-item{
+    width: auto;
+    height: auto;
+    display: block;
+    position: relative;
+}
+
+.card-number {
+    width: auto;
+    height: auto;
+    display: block;
+    position: absolute;
+    left: 10px;
+    top: 20px;
+}
+
+.card-title {
+    width: auto;
+    height: auto;
+    display: block;
+    font-family: Georgia;
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 45px;
+    text-align: center;
+    color: black;
+    padding-top: 55px;
+    padding-bottom: 55px;
+}
+
+.card-image-wrap {
+    width: auto;
+    height: auto;
+    display: block;
+    margin-top: 60px;
+}
+
+.card-middle{
+    width: auto;
+    height: auto;
+    display: block;
+    margin-top: 287px;
+}
+
+.card-bottom{
+    width: auto;
+    height: auto;
+    display: block;
+    margin-top: 53px;
+}
+
+.story-section {
+    width: auto;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 50px;
+    background-color: #245852;
+}
+
+.story-content {
+    width: auto;
+    height: auto;
+    display: block;
+    padding: 160px 0 150px;
+}
+
+.story-content p {
+    width: auto;
+    height: auto;
+    display: block;
+    margin-bottom: 30px;
+}
+
+.text-white {
+    width: auto;
+    height: auto;
+    display: block;
+    color: white;
+}
+
+video{
+    width: 640px;
+    height: 360px;
+    display: block;
+    margin-top: 120px;
+    border-radius: 10px;
+}
+
+.product-section {
+    width: auto;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    gap: 85px;
+    margin-top: 120px;
+}
+
+.product-gallery {
+    width: auto;
+    height: auto;
+    display: block;
+    position: relative;
+}
+
+.product-image-card {
+    width: auto;
+    height: auto;
+    display: block;
+    position: absolute;
+    bottom: -84px;
+    left: -20px;
+}
+
+.product-info p {
+    width: auto;
+    height: auto;
+    display: block;
+    margin-bottom: 40px;
+}
+
+.product-label {
+    width: auto;
+    height: auto;
+    display: block;
+    font-family: Lato;
+    font-weight: 600;
+    font-size: 25px;
+    line-height: 40px;
+    color: #424242;
+}
+
+.site-footer {
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+    padding: 7vw;
+    margin-top: 160px;
+    background-color: #245852;
+}
+
+.site-footer a {
+    width: auto;
+    height: auto;
+    display: inline;
+    font-family: Lato;
+    font-weight: 600;
+    font-size: 25px;
+    line-height: 25px;
+    text-decoration: none;
+    color: white;
+}
+
+.footer-brand {
+    width: auto;
+    height: auto;
+    display: block;
+    font-family: Avenir;
+    font-weight: 900;
+    font-size: 40px;
+    line-height: 40px;
+    color: white;
+}
+
+.nav-menu-bottom ul {
+    width: auto;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    font-family: Lato;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 85px;
+    color: black;
+    list-style-type: none;
+}
